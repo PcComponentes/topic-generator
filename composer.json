@@ -1,0 +1,23 @@
+{
+  "name": "pccomponentes/topic-generator",
+  "description": "Topic Generator",
+  "license": "MIT",
+  "type": "library",
+  "authors": [
+    {
+      "name": "Zoilo Mora",
+      "email": "4701956+zoilomora@users.noreply.github.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "PcComponentes\\TopicGenerator\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^7.4"
+  },
+  "require-dev": {
+    "pccomponentes/coding-standard": "^1.0"
+  }
+}
