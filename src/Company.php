@@ -5,7 +5,7 @@ namespace PcComponentes\TopicGenerator;
 
 abstract class Company extends ClassAsKeyMultiton
 {
-    public static function instance(): Company
+    public static function instance(): static
     {
         return parent::instance();
     }

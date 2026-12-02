@@ -11,7 +11,7 @@ final class Topic
         string $version,
         string $type,
         string $resource,
-        string $name
+        string $name,
     ): string {
         return \implode(
             '.',
