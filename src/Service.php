@@ -5,7 +5,7 @@ namespace PcComponentes\TopicGenerator;
 
 abstract class Service extends ClassAsKeyMultiton
 {
-    public static function instance(): Service
+    public static function instance(): static
     {
         return parent::instance();
     }
